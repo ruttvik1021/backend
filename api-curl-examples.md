@@ -78,3 +78,13 @@ curl -X PUT http://localhost:3000/todos/1 \
 
 curl -X DELETE http://localhost:3000/todos/1 \
  -H "Authorization: Bearer <TOKEN>"
+
+# Example: Form Data Request with File Upload (User Avatar)
+
+# Upload an avatar for a user (requires JWT token)
+
+curl -X POST http://localhost:3000/users/avatar \
+ -H "Authorization: Bearer <TOKEN>" \
+ -F "avatar=@/path/to/avatar.jpg"
+
+# Replace /path/to/avatar.jpg with the path to your image file
